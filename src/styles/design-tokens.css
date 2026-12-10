@@ -1,0 +1,209 @@
+/* ==========================================================================
+   MELODRAMA PALETTE & MONOCHROMATIC TONAL ARCHITECTURE
+   Verbatim tokens from global_design.txt (Section 4.4)
+   ========================================================================== */
+
+/* --- 1. LIGHT MODE BASE + BLUE ELEMENTS (:root, body.light) --- */
+:root,
+body.light {
+  --clr-bg: #e5edf9;
+  --clr-bg-nav: rgba(229, 237, 249, 0.94);
+  --clr-card: #ffffff;
+  --clr-card-sub: #f0f5fd;
+  --clr-card-border: #adc6ee;
+  --clr-card-inner-border: #c6d9f7;
+
+  --clr-fg: #131d45;
+  --clr-fg-alt: #030a3c;
+  --clr-fg-muted: #384c82;
+
+  --clr-loud-crimson: #af2134;
+  --clr-loud-crimson-hover: #921828;
+  --clr-loud-amber: #fbad5b;
+
+  --clr-primary: #1b46ab;
+
+  --clr-primary-container: #d2e4fc;
+  --clr-on-primary-container: #030a3c;
+  --clr-secondary-container: #cbe3fd;
+  --clr-on-secondary-container: #002960;
+
+  --clr-crimson-container: #fee1e5;
+  --clr-amber-container: #fff0db;
+
+  --clr-surface-azure: #e3efff;
+  --clr-surface-azure-border: #a7caf7;
+  --clr-surface-crimson: #ffeaee;
+  --clr-surface-crimson-border: #f0b2be;
+
+  --clr-input-bg: #dbe7fa;
+  --clr-input-border: #89abdf;
+
+  --radius-floating: 0;
+  --radius-card: 0;
+  --radius-sub: 0;
+  --radius-pill: 9999px;
+}
+
+:root,
+body.light[data-elements="blue"] {
+  --clr-elem-bg: #e6f0fe;
+  --clr-elem-border: #a7caf7;
+  --clr-elem-alt-bg: #d8e7fc;
+  --clr-elem-alt-border: #94bdf5;
+  --clr-elem-inner-bg: #f4f8ff;
+  --clr-elem-inner-border: #bdd2f7;
+}
+
+/* --- 2. DARK MODE BASE + BLUE ELEMENTS (body.dark) --- */
+body.dark {
+  --clr-bg: #0f1b3d;
+  --clr-bg-nav: rgba(20, 34, 77, 0.94);
+  --clr-card: #172859;
+  --clr-card-sub: #1f3473;
+  --clr-card-border: #3b59ab;
+  --clr-card-inner-border: #2f4991;
+
+  --clr-fg: #eef3ff;
+  --clr-fg-alt: #ffffff;
+  --clr-fg-muted: #b8cbf5;
+
+  --clr-loud-crimson: #ef4760;
+  --clr-loud-crimson-hover: #ff5c74;
+  --clr-loud-amber: #fbad5b;
+
+  --clr-primary: #78bcff;
+
+  --clr-primary-container: #2b4ca3;
+  --clr-on-primary-container: #ffffff;
+  --clr-secondary-container: #233f8a;
+  --clr-on-secondary-container: #eef5ff;
+
+  --clr-crimson-container: rgba(239, 71, 96, 0.24);
+  --clr-amber-container: rgba(251, 173, 91, 0.22);
+
+  --clr-surface-azure: #1f3575;
+  --clr-surface-azure-border: #4365bd;
+  --clr-surface-crimson: #451b2b;
+  --clr-surface-crimson-border: #9e405d;
+
+  --clr-input-bg: #12204a;
+  --clr-input-border: #3b59ab;
+}
+
+body.dark[data-elements="blue"] {
+  --clr-elem-bg: #1f3575;
+  --clr-elem-border: #4365bd;
+  --clr-elem-alt-bg: #27418c;
+  --clr-elem-alt-border: #5074cf;
+  --clr-elem-inner-bg: #1a2d66;
+  --clr-elem-inner-border: #3b59ab;
+}
+
+/* --- 3. LIGHT AMBER SHADE & ELEMENTS --- */
+body.light[data-shade="amber"] {
+  --clr-bg: #fdf2e3;
+  --clr-bg-nav: rgba(253, 242, 227, 0.94);
+  --clr-card: #fffaf3;
+  --clr-card-sub: #fff2de;
+  --clr-card-border: #e8be82;
+  --clr-card-inner-border: #f2d5aa;
+  --clr-fg: #3b2307;
+  --clr-fg-alt: #241302;
+  --clr-fg-muted: #7d5320;
+  --clr-input-bg: #fbe8cc;
+  --clr-input-border: #d9a760;
+}
+
+body.light[data-elements="amber"] {
+  --clr-elem-bg: #ffefd6;
+  --clr-elem-border: #eab975;
+  --clr-elem-alt-bg: #ffe4bd;
+  --clr-elem-alt-border: #e2ab5e;
+  --clr-elem-inner-bg: #fff8ec;
+  --clr-elem-inner-border: #efc88d;
+  --clr-primary: #944d05;
+  --clr-primary-container: #ffe0b2;
+  --clr-on-primary-container: #4a2400;
+}
+
+/* --- 4. DARK AMBER SHADE & ELEMENTS --- */
+body.dark[data-shade="amber"] {
+  --clr-bg: #24180c;
+  --clr-bg-nav: rgba(46, 31, 16, 0.94);
+  --clr-card: #322211;
+  --clr-card-sub: #3f2b16;
+  --clr-card-border: #7d572c;
+  --clr-card-inner-border: #664723;
+  --clr-fg: #fcf0e1;
+  --clr-fg-alt: #fffaf2;
+  --clr-fg-muted: #e6c59c;
+  --clr-input-bg: #291b0e;
+  --clr-input-border: #7d572c;
+}
+
+body.dark[data-elements="amber"] {
+  --clr-elem-bg: #3f2b17;
+  --clr-elem-border: #8f6434;
+  --clr-elem-alt-bg: #4c341c;
+  --clr-elem-alt-border: #a3733d;
+  --clr-elem-inner-bg: #372513;
+  --clr-elem-inner-border: #7d572c;
+  --clr-primary: #fbad5b;
+  --clr-primary-container: #5e3f1f;
+  --clr-on-primary-container: #fff3e3;
+}
+
+/* --- 5. LIGHT RED SHADE & ELEMENTS --- */
+body.light[data-shade="red"] {
+  --clr-bg: #fbecee;
+  --clr-bg-nav: rgba(251, 236, 238, 0.94);
+  --clr-card: #fff8f9;
+  --clr-card-sub: #ffeaee;
+  --clr-card-border: #e8a7b3;
+  --clr-card-inner-border: #f2c4cd;
+  --clr-fg: #3d0c14;
+  --clr-fg-alt: #26040a;
+  --clr-fg-muted: #823442;
+  --clr-input-bg: #fadadd;
+  --clr-input-border: #d67e8e;
+}
+
+body.light[data-elements="red"] {
+  --clr-elem-bg: #ffe8ed;
+  --clr-elem-border: #eca8b6;
+  --clr-elem-alt-bg: #ffdbe3;
+  --clr-elem-alt-border: #e391a2;
+  --clr-elem-inner-bg: #fff4f6;
+  --clr-elem-inner-border: #f2c4cd;
+  --clr-primary: #af2134;
+  --clr-primary-container: #ffd6de;
+  --clr-on-primary-container: #5c0714;
+}
+
+/* --- 6. DARK RED SHADE & ELEMENTS --- */
+body.dark[data-shade="red"] {
+  --clr-bg: #260f17;
+  --clr-bg-nav: rgba(51, 19, 31, 0.94);
+  --clr-card: #361521;
+  --clr-card-sub: #451b2b;
+  --clr-card-border: #8a3750;
+  --clr-card-inner-border: #702b41;
+  --clr-fg: #fdedf0;
+  --clr-fg-alt: #fff7f9;
+  --clr-fg-muted: #edb4c2;
+  --clr-input-bg: #2b111b;
+  --clr-input-border: #8a3750;
+}
+
+body.dark[data-elements="red"] {
+  --clr-elem-bg: #451b2b;
+  --clr-elem-border: #9e405d;
+  --clr-elem-alt-bg: #542235;
+  --clr-elem-alt-border: #b34b6b;
+  --clr-elem-inner-bg: #3d1726;
+  --clr-elem-inner-border: #8a3750;
+  --clr-primary: #ff788f;
+  --clr-primary-container: #69243a;
+  --clr-on-primary-container: #ffe8ed;
+}
