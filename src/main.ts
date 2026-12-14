@@ -359,7 +359,9 @@ class AppController {
       <section class="floating-box has-reg-marks" aria-label="${t(this.lang, 'results_heading')}">
         <div class="section__header-bar">
           <h2 class="section__title">${t(this.lang, 'results_heading')}</h2>
-          <span class="muted-note tabular-nums">${this.results.length}</span>
+          <div class="section__header-actions">
+            <span class="muted-note tabular-nums">${this.results.length}</span>
+          </div>
         </div>
         <ul class="hairline-list">
           ${this.results
@@ -456,8 +458,8 @@ class AppController {
     return `
       <section class="floating-box has-reg-marks">
         <div class="section__header-bar">
-          <div>
-            <h1>${t(this.lang, 'app_title')}</h1>
+          <div class="section__title-group">
+            <h1 class="hero__greeting--index">${t(this.lang, 'app_title')}</h1>
             <p class="muted-note">${t(this.lang, 'app_subtitle')}</p>
           </div>
         </div>
@@ -528,9 +530,9 @@ class AppController {
           <h2 class="section__title">${t(this.lang, 'input_heading')}</h2>
           ${
             this.pdfQueue.length > 0
-              ? `<button type="button" id="btn-clear-pdfs" class="btn btn--mini btn--danger" ${
+              ? `<div class="section__header-actions"><button type="button" id="btn-clear-pdfs" class="btn btn--mini btn--danger" ${
                   this.isRunning ? 'disabled' : ''
-                }>${t(this.lang, 'file_clear')}</button>`
+                }>${t(this.lang, 'file_clear')}</button></div>`
               : ''
           }
         </div>
@@ -644,7 +646,7 @@ class AppController {
                 <span class="terminal-dot terminal-dot--amber"></span>
                 <span class="terminal-dot terminal-dot--primary"></span>
               </div>
-              <span class="muted-note">${t(this.lang, 'console_title')}</span>
+              <span class="muted-note"><span class="terminal-prompt" aria-hidden="true">$</span>${t(this.lang, 'console_title')}</span>
               <button type="button" id="btn-clear-log" class="btn btn--mini">${t(
                 this.lang,
                 'console_clear'
@@ -668,9 +670,9 @@ class AppController {
           <h1 class="section__title">${t(this.lang, 'img_heading')}</h1>
           ${
             this.imageQueue.length > 0
-              ? `<button type="button" id="btn-img-clear" class="btn btn--mini btn--danger" ${
+              ? `<div class="section__header-actions"><button type="button" id="btn-img-clear" class="btn btn--mini btn--danger" ${
                   this.imgBusy ? 'disabled' : ''
-                }>${t(this.lang, 'img_clear')}</button>`
+                }>${t(this.lang, 'img_clear')}</button></div>`
               : ''
           }
         </div>
@@ -755,7 +757,7 @@ class AppController {
     return `
       <section class="floating-box has-reg-marks">
         <div class="section__header-bar">
-          <div>
+          <div class="section__title-group">
             <h1 class="section__title">${t(this.lang, 'drafts_heading')}</h1>
             <p class="muted-note">${t(this.lang, 'drafts_note')}</p>
           </div>
